@@ -1,10 +1,14 @@
-"""The Printer Excuse Open entry for make.fun."""
+"""make.fun entry: The Printer Excuse Open."""
 
 import os
 
-# The entry line: 119 characters, limit 160.
-# Written by this program to $MAKEFUN_OUTPUT_DIR/entry.txt, no trailing newline.
-LINE = "The printer isn't jammed, it's staging a protest — it refuses to print anything until someone finally reads the manual."
+# Entry line: 119 characters, limit 160. One excuse line: the printer is not
+# broken, it is on strike until the manual gets read.
+# main.py writes it to $MAKEFUN_OUTPUT_DIR/entry.txt with no trailing newline.
+LINE = (
+    "The printer isn't jammed, it's staging a protest — "
+    "it refuses to print anything until someone finally reads the manual."
+)
 
 
 def main():
